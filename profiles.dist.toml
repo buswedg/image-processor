@@ -1,0 +1,49 @@
+[portrait-full]
+output = { format = "PNG" }
+geometry = { size = [692, 1024] }
+
+[portrait-full.modules]
+gemini_watermark_remover = {}
+
+
+[portrait-medium]
+output = { format = "PNG" }
+geometry = { size = [330, 432] }
+
+[portrait-medium.modules]
+gemini_watermark_remover = {}
+face_detector = { detector = { scale_factor = 1.15, min_neighbors = 6 }, crop = { vertical_bias = 0.8, horizontal_bias = 0.3, zoom = 2.0 } }
+
+
+[portrait-small]
+output = { format = "PNG" }
+geometry = { size = [185, 242] }
+
+[portrait-small.modules]
+gemini_watermark_remover = {}
+face_detector = { detector = { scale_factor = 1.15, min_neighbors = 6 }, crop = { vertical_bias = 0.6, horizontal_bias = 0.3, zoom = 3.0 } }
+
+
+[icon]
+output = { format = "PNG", convert = "RGBA", optimize = true }
+geometry = { size = [256, 256], crop_mode = "fit", trim = true }
+
+
+[logo]
+output = { format = "PNG", convert = "RGBA", size_mb = 0.8 }
+geometry = { max_dim = [800], crop_mode = "fit", trim = true }
+
+
+[hero]
+output = { format = "JPEG", quality = 90, size_mb = 1.2 }
+geometry = { size = [3840, 1240], crop_mode = "fill" }
+
+
+[background]
+output = { format = "JPEG", quality = 85, size_mb = 1.8 }
+geometry = { size = [3840, 2160], crop_mode = "fill" }
+
+
+[screenshot]
+output = { format = "JPEG", quality = 90, size_mb = 1.0 }
+geometry = { max_dim = [1920, 1080] }

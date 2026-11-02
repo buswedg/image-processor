@@ -1,0 +1,10 @@
+[project]
+name = "Image Processor"
+package = "image_processor"
+venv = ".venv"
+default = "cli"
+elevate = false
+
+[commands]
+cli = { cmd = ["python", "-m", "image_processor.cli"], description = "Command-line interface" }
+profile = { cmd = ["python", "-m", "image_processor.cli", "profile"], description = "Process an image using a profile" }
